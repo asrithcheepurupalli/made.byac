@@ -22,8 +22,8 @@ export const LEGAL: LegalPageData[] = [
     title: "Privacy policy · made. by ac",
     description: "What made. by ac collects through this website, why, who processes it, how long we keep it and how to ask us to change or delete it.",
     h1: "Privacy policy",
-    updated: "8 October 2026",
-    intro: "made. by ac is a design and development studio in Visakhapatnam, India. This page explains, in plain words, what this website collects about you and what we do with it. We collect very little.",
+    updated: "17 December 2026",
+    intro: "made. by ac is a design and development studio in Visakhapatnam, India. This page explains, in plain words, what we collect about you through this website and through our forms on Facebook and Instagram, and what we do with it. We collect very little.",
     sections: [
       {
         h: "What we collect",
@@ -31,13 +31,14 @@ export const LEGAL: LegalPageData[] = [
         bullets: [
           "Contact form: the name, email address, WhatsApp or phone number and message you type in. The email and phone number are optional, but we need at least one to reply.",
           "WhatsApp, email and phone: if you message or call us, we receive whatever you send and your number or address. Those services have their own privacy terms.",
+          "Forms on our Facebook and Instagram ads: if you fill in one of our lead forms, we receive the answers you choose, your name, your phone number and your business or clinic name. Meta shows you these details before you submit, and also handles them under its own privacy policy. We use them to call or message you about what you asked for.",
           "Visit statistics: we use Vercel Web Analytics and Google Analytics to count visits and see which pages help. Vercel Web Analytics does not use cookies. Google Analytics sets cookies in your browser and records things like the pages visited, referring site, device type, browser and approximate location. We do not send it your name, email or phone number.",
         ],
       },
       {
         h: "What we do not do",
         p: [
-          "We do not run ads, we do not build profiles of individual visitors and we do not sell or rent your details. The fonts on this site are served from our own address, so no font provider sees your visit.",
+          "We do not build profiles of individual visitors and we do not sell or rent your details. The fonts on this site are served from our own address, so no font provider sees your visit.",
         ],
       },
       {
@@ -62,13 +63,14 @@ export const LEGAL: LegalPageData[] = [
           "Vercel hosts the website and provides one of the analytics tools. Its servers can be outside India.",
           "Google provides Google Analytics. It processes visit data on our behalf, and its servers can be outside India.",
           "Resend delivers the contact form to our inbox as an email. It processes your name, contact details and message while delivering them, and its servers can be outside India.",
+          "Meta provides the lead forms on our Facebook and Instagram ads and holds the responses for us to read. Its servers can be outside India.",
           "Our email provider holds the messages we receive in the studio mailbox.",
         ],
       },
       {
         h: "How long we keep it",
         p: [
-          "Enquiries stay in our mailbox for as long as we need them to reply, to run a project and to keep a record of the conversation. If you want yours removed sooner, ask and we will delete it. The website itself does not store form submissions in any database.",
+          "Enquiries stay in our mailbox for as long as we need them to reply, to run a project and to keep a record of the conversation. If you want yours removed sooner, ask and we will delete it. The website itself does not store form submissions in any database. Responses to our Facebook and Instagram lead forms stay in our Meta business account while we are in touch with you, and we delete our copy if you ask.",
         ],
       },
       {
@@ -93,7 +95,7 @@ export const LEGAL: LegalPageData[] = [
         h: "Contact",
         p: [`Questions, requests and complaints about your data go to ${EMAIL}. We read every message ourselves.`],
       },
-      { h: "Version history", p: ["8 October 2026: added Google Analytics and its cookies.", "4 October 2026: first published."] },
+      { h: "Version history", p: ["17 December 2026: added our Facebook and Instagram ads and their lead forms.", "8 October 2026: added Google Analytics and its cookies.", "4 October 2026: first published."] },
     ],
   },
   {
